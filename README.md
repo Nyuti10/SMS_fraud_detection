@@ -1,5 +1,5 @@
 
-# Shreya Streamlit App (Starter)
+# Streamlit App (Starter)
 
 ## Steps
 1) Put your exported `model.pkl` and `vectorizer.pkl` (from Colab) in this folder.
